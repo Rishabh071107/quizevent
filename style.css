@@ -1,0 +1,69 @@
+ body { 
+    font-family: Arial;
+     margin: 20px;
+     }
+    input {
+         margin-bottom: 10px; 
+        }
+    button { 
+        margin-top: 10px; 
+
+    }
+    div {
+         margin-bottom: 20px;
+         }
+    pre { 
+        background: #f0f0f0;
+         padding: 10px;
+         }
+
+       
+       body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;   
+  align-items: center;      
+  height: 100vh;             
+  margin: 0;
+}
+
+
+#registration{
+  border: 1px solid orangered;   
+  padding: 20px;            
+  width: 500px;      
+  height: 400px;       
+  text-align: left;          
+  background: #f9f9f9;       
+}
+
+
+
+.but2{
+  border-radius: 25px;
+  color: white;
+  background-color: orangered;
+}
+
+
+
+.regi{
+  font-family: Bungee Spice;
+  border-radius: 25px  ;
+  border: 1px orangered;
+  font-size: 35px;
+}
+.but1{
+  border-radius: 25px;
+  color: white;
+  background-color: orangered;
+  width: 300px;
+  font-size: 35px;
+}
+
+.inp{
+  border-radius:25px;
+  size:25px;
+}
+
+

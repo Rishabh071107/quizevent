@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Quiz</title>
+ <link rel="stylesheet" href="style.css">
+ <script src="neo.js"></script>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+
+
+<div id="registration" class="regi">
+  <h2> Register</h2>
+  <label>Name: </label><input id="name" class="inp"><br>
+  <label>Email: </label><input id="email" class="inp"><br>
+  <label>Age: </label><input id="age" class="inpW"><br>
+  <button onclick="register()" class="but1">Register</button>
+  <p id="regError" style="color:red;"></p>
+</div>
+
+
+<div id="quiz" style="display:none;">
+  <h2> Quiz</h2>
+  
+  <p>1. which is a even number?</p>
+  <input type="radio" id="q1a"><label>3</label><br>
+  <input type="radio" id="q1b"><label>4</label><br>
+  <input type="radio" id="q1c"><label>5</label><br>
+
+  <p>2. What is the name of our planet?</p>
+  <input type="radio" id="q2a"><label>earth</label><br>
+  <input type="radio" id="q2b"><label>Mars</label><br>
+
+  <p>3. which is the longest beach?</p>
+  <input type="radio" id="q3a"><label>Marina beach</label><br>
+  <input type="radio" id="q3b"><label>Miami beach</label><br>
+
+  <button onclick="Quiz()" class="but2">Submit Quiz</button>
+</div>
+
+
+<div id="result" style="display:none;">
+  <h2> Result</h2>
+  <div id="resultBox"></div>
+  <h3>JSON Data:</h3>
+  <pre id="jsonData"></pre>
+</div>
+
